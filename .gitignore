@@ -1,0 +1,21 @@
+# Virtual environments & IDE settings
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Backups & OS files
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local dataset
+dataset/
+
+# Large model weights (>100 MB) & TensorBoard logs
+*.pth
+*.pt
+*.ckpt
+experiments/*/logs/
+

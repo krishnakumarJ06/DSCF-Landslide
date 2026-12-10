@@ -1,0 +1,23 @@
+# Deep Learning framework (with CUDA support recommended for NVIDIA GPU)
+torch
+torchvision
+
+# Numerical and Data Processing
+numpy
+pandas
+
+# Image Processing and Computer Vision
+opencv-python
+pillow
+
+# Plotting and Visualizations
+matplotlib
+
+# Progress Bars
+tqdm
+
+# Training Tracking and Logging
+tensorboard
+
+# Web Interface
+streamlit

@@ -1,0 +1,7 @@
+﻿Metric,Original paper (%),Proposed balanced + augmentation (%),Difference (percentage points),Direct comparison
+Precision,80.84,81.25,+0.41,Yes
+Recall,77.89,81.44,+3.55,Yes
+F1-score,79.35,81.35,+2.00,Yes
+mIoU (paper) vs IoU (project),81.74,68.56,N/A,No — mIoU and foreground IoU may differ
+Dice score (project only),Not separately reported,81.35,N/A,No — paper F1 is shown separately
+Pixel accuracy (project only),Not reported in Table III,98.70,N/A,No
