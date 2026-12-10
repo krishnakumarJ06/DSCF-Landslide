@@ -10,12 +10,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Local dataset
-dataset/
-
-# Large model weights (>100 MB) & TensorBoard logs
-*.pth
+# Keep latest checkpoint excluded so Git LFS stays within GitHub's 1 GB free tier
+latest_model.pth
 *.pt
 *.ckpt
-experiments/*/logs/
-
